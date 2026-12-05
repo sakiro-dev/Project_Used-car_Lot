@@ -1,0 +1,151 @@
+QWidget#window, QDialog {
+    background: #f5f6f8;
+}
+
+QLabel { color: #252a32; background: transparent; }
+QLabel#title { font-size: 34px; font-weight: 700; }
+QLabel#brand { font-size: 19px; font-weight: 700; }
+QLabel#section { font-size: 16px; font-weight: 700; }
+QLabel#ratioValue { color: #ad4819; font-size: 27px; font-weight: 700; }
+QLabel#muted { color: #5e6978; }
+QLabel#stageCount { font-weight: 600; }
+QCheckBox { color: #252a32; spacing: 7px; }
+
+QFrame#appHeader { background: white; border: 1px solid #e0e4ea; border-radius: 12px; }
+QLabel#monogram { color: #ffd2ad; background: #2b333e; padding: 6px 9px; border-radius: 6px; font-size: 15px; font-weight: 700; }
+QLabel#edition { color: #637082; font-size: 13px; }
+QFrame#panel, QFrame#callbackPanel {
+    background: #ffffff;
+    border: 1px solid #e0e4ea;
+    border-radius: 14px;
+}
+QWidget#desk, QWidget#report, QWidget#scheduleBody { background: #f5f6f8; }
+QFrame[metricKind="dark"]#panel { background: #2b333e; border-color: #2b333e; }
+QFrame[metricKind="warm"]#panel { background: #ffead8; border-color: #f0d3b9; }
+QLabel#deskMetric { font-size: 32px; font-weight: 700; }
+QLabel#metricCaption, QLabel#agendaGroup { font-size: 13px; font-weight: 600; }
+QFrame[metricKind="dark"] QLabel#deskMetric { color: #ffffff; }
+QFrame[metricKind="dark"] QLabel#metricCaption { color: #e0e5eb; }
+QFrame[metricKind="warm"] QLabel { color: #86370f; }
+QFrame#clientPreview { background: #f6f7f9; border-left: 3px solid #d45b19; border-radius: 6px; }
+QFrame#callbackPanel { background: #ffffff; border-top: 3px solid #d45b19; }
+QLabel#agendaGroup { color: #586574; padding-top: 4px; }
+
+QPushButton {
+    background: #ffffff;
+    color: #434c59;
+    border: 1px solid #d9dde3;
+    border-radius: 9px;
+    padding: 8px 14px;
+    font-weight: 600;
+}
+QPushButton:hover { background: #f5f6f8; border-color: #bbc2cb; }
+QPushButton:focus { border-color: #d45b19; }
+QPushButton:disabled { color: #697483; background: #eceff3; border-color: #d8dee5; }
+QPushButton#primary {
+    color: white;
+    background: #b94a10;
+    border-color: #b94a10;
+}
+QPushButton#primary:hover {
+    background: #9e3b0a;
+    border-color: #9e3b0a;
+}
+QPushButton#primary:focus { border-color: #ffc393; }
+QPushButton#nav { color: #526071; background: transparent; border: 0; border-bottom: 3px solid transparent; border-radius: 0; padding: 7px 12px; }
+QPushButton#nav:hover, QPushButton#nav:focus { background: #f9ecdf; color: #783510; }
+QPushButton#nav:checked { color: #a63f09; border-bottom-color: #d45b19; }
+QPushButton#clientTile {
+    background: #ffffff;
+    border-color: #dfe4eb;
+    text-align: left;
+    padding: 9px 10px;
+}
+QPushButton#clientTile:hover { background: #fff3e8; border-color: #dfad8b; }
+QPushButton#clientTile[overdue="true"] { background: #fff0eb; color: #a63e2a; border-color: #ecb9aa; }
+QPushButton#clientTile:focus { border-color: #d45b19; }
+
+QScrollArea, QWidget#funnelBoard { background: transparent; }
+QPushButton#scope:checked { background: #343e4b; border-color: #343e4b; color: white; }
+QPushButton#scope:focus, QPushButton#dealCard:focus { border-color: #d45b19; }
+QPushButton#dealCard { padding: 0; border-radius: 9px; }
+QPushButton#dealCard:hover { background: #fff8f1; border-color: #dfad8b; }
+QLabel#dealCar { font-size: 16px; font-weight: 700; }
+QLabel#dealNote { font-size: 13px; color: #414d5c; }
+QLabel#dealCall { font-size: 12px; font-weight: 600; color: #89421d; padding-top: 4px; }
+QPushButton#stageLink { text-align: left; color: #8c3d17; border-color: transparent; padding: 6px 4px; }
+QPushButton#stageLink:hover, QPushButton#stageLink:focus { background: #fff3e8; border-color: #dfad8b; }
+QFrame#funnelColumn { background: #eef0f4; border: 1px solid #e0e4ea; border-radius: 12px; }
+QLabel#funnelTitle {
+    padding: 7px 8px;
+    border-radius: 7px;
+    background: #e0e8ef;
+    color: #354d66;
+    font-weight: 700;
+}
+QFrame#funnelColumn[stage="1"] QLabel#funnelTitle { background: #fae3d1; color: #943d10; }
+QFrame#funnelColumn[stage="2"] QLabel#funnelTitle { background: #dce8f6; color: #365d8f; }
+QFrame#funnelColumn[stage="3"] QLabel#funnelTitle { background: #e2eee5; color: #35694b; }
+QFrame#funnelColumn[stage="4"] QLabel#funnelTitle { background: #f7e3e0; color: #a54034; }
+
+QTableWidget {
+    background: #ffffff;
+    alternate-background-color: #f8f9fb;
+    color: #252a32;
+    border: 1px solid #e0e4ea;
+    border-radius: 8px;
+    selection-background-color: #fce7d7;
+    selection-color: #632f17;
+}
+QHeaderView::section {
+    background: #eef1f5;
+    color: #384453;
+    border: none;
+    padding: 10px 8px;
+    font-weight: 600;
+}
+QTableWidget::item { padding-left: 9px; }
+
+QLineEdit, QComboBox, QDateTimeEdit, QPlainTextEdit {
+    background: #ffffff;
+    color: #252a32;
+    border: 1px solid #cddbe6;
+    border-radius: 7px;
+    padding: 6px 8px;
+    selection-background-color: #fce7d7;
+    selection-color: #632f17;
+}
+QLineEdit:focus, QComboBox:focus, QDateTimeEdit:focus, QPlainTextEdit:focus {
+    border-color: #d45b19;
+}
+QDateTimeEdit:disabled, QPlainTextEdit[readOnly="true"] { background: #eaf0f4; color: #40586a; }
+
+QProgressBar {
+    background: #eceff3;
+    border: none;
+    border-radius: 5px;
+    max-height: 10px;
+}
+QProgressBar::chunk {
+    background: #d45b19;
+    border-radius: 5px;
+}
+
+QFrame#dayStrip { background: #303945; border-radius: 10px; }
+QLabel#dayName { color: #ffffff; font-size: 18px; font-weight: 600; }
+QGroupBox { background: #ffffff; color: #293442; border: 1px solid #e0e4ea; border-radius: 12px;
+            margin-top: 11px; padding: 18px 12px 12px; font-weight: 600; }
+QGroupBox::title { subcontrol-origin: margin; left: 12px; padding: 1px 7px; background: #f5f6f8; border-radius: 4px; }
+QPushButton#slot { padding: 7px 4px; color: #49596a; background: #f6f8fa; border-color: #dde4ea; }
+QPushButton#slot[state="Назначен"], QLabel#visitStatus[state="Назначен"], QLabel#visitSummary {
+    background: #fff0e2; color: #8d3c15; border-color: #e9bd98;
+}
+QPushButton#slot[state="Приехал"], QLabel#visitStatus[state="Приехал"] {
+    background: #e7f2e9; color: #305d41; border-color: #b6d2bc;
+}
+QPushButton#slot:hover, QPushButton#slot:focus { border: 1px solid #ab490f; color: #823809; }
+QLabel#visitStatus, QLabel#visitSummary { background: #eef1f4; color: #536171; padding: 5px 8px; border-radius: 5px; font-weight: 600; }
+QLabel#bookingError { color: #a63e2a; }
+QTabWidget::pane { background: white; border: 1px solid #dfe4ea; border-radius: 8px; padding: 5px; }
+QTabBar::tab { background: transparent; color: #596777; padding: 8px 13px; border-bottom: 2px solid transparent; }
+QTabBar::tab:selected { color: #963e12; border-bottom-color: #d45b19; }
